@@ -6,7 +6,7 @@
 &nbsp;<a href="https://github.com/vranasinghe?tab=followers">
   <!-- FOLLOWERS-BADGE:START --><img src="https://img.shields.io/badge/FOLLOWERS-4-00aaff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Followers"/><!-- FOLLOWERS-BADGE:END --></a>
 &nbsp;<a href="https://github.com/vranasinghe?tab=repositories">
-  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-20-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
+  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-21-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
 <!-- PORTFOLIO & LINKEDIN --><a href="https://venuja.online">
   <img src="https://img.shields.io/badge/Portfolio-venuja.online-00aaff?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 &nbsp;<a href="https://www.linkedin.com/in/your-profile/">
@@ -145,11 +145,11 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
+| [**Multi-Agent-System**](https://github.com/vranasinghe/Multi-Agent-System) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 29, 2026 |
 | [**Medical-Guideline-RAG-System**](https://github.com/vranasinghe/Medical-Guideline-RAG-System) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Nov 28, 2026 |
 | [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Nov 28, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 26, 2026 |
 | [**Expense_Tracking_Mobile_App**](https://github.com/vranasinghe/Expense_Tracking_Mobile_App) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Nov 25, 2026 |
-| [**poth-collective**](https://github.com/vranasinghe/poth-collective) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | Poth Collective — book discovery, reading community and independent bookshop management, built with  | Nov 24, 2026 |
 <!-- RECENT-REPOS:END -->
 
 <!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
@@ -158,12 +158,12 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🔀 Opened a pull request in **portfolio** · <sub>Nov 28</sub>
-2. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 26</sub>
-3. 🔀 Opened a pull request in **portfolio** · <sub>Nov 28</sub>
-4. 🌱 Created branch feat/phase-7-and-hardening in **Multi-Tenant-AI-Customer-Support-Platform-with-RAG** · <sub>Nov 26</sub>
-5. 🔨 Pushed 0 commits to **Multi-Tenant-AI-Customer-Support-Platform-with-RAG** · <sub>Nov 26</sub>
-6. 🌱 Created branch feat/milestone-a-hardening in **Multi-Tenant-AI-Customer-Support-Platform-with-RAG** · <sub>Nov 26</sub>
+1. 🔨 Pushed 0 commits to **Medical-Guideline-RAG-System** · <sub>Nov 28</sub>
+2. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 28</sub>
+3. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 26</sub>
+4. 🌱 Created branch docs/professional-readme in **Multi-Tenant-AI-Customer-Support-Platform-with-RAG** · <sub>Nov 26</sub>
+5. 🔀 Opened a pull request in **portfolio** · <sub>Nov 28</sub>
+6. 🔀 Opened a pull request in **portfolio** · <sub>Nov 28</sub>
 <!-- ACTIVITY:END -->
 
 <img src="assets/divider.svg" width="100%"/>
