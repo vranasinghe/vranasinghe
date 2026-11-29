@@ -145,9 +145,9 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
+| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Nov 29, 2026 |
 | [**Multi-Agent-System**](https://github.com/vranasinghe/Multi-Agent-System) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 29, 2026 |
 | [**Medical-Guideline-RAG-System**](https://github.com/vranasinghe/Medical-Guideline-RAG-System) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Nov 28, 2026 |
-| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Nov 28, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 26, 2026 |
 | [**Expense_Tracking_Mobile_App**](https://github.com/vranasinghe/Expense_Tracking_Mobile_App) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Nov 25, 2026 |
 <!-- RECENT-REPOS:END -->
@@ -158,12 +158,12 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🔨 Pushed 0 commits to **Medical-Guideline-RAG-System** · <sub>Nov 28</sub>
-2. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 28</sub>
-3. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 26</sub>
-4. 🌱 Created branch docs/professional-readme in **Multi-Tenant-AI-Customer-Support-Platform-with-RAG** · <sub>Nov 26</sub>
-5. 🔀 Opened a pull request in **portfolio** · <sub>Nov 28</sub>
-6. 🔀 Opened a pull request in **portfolio** · <sub>Nov 28</sub>
+1. 🌱 Created branch feature/UI in **abdulbaasitkowdu-wq/Team_Acension_SLIIT** · <sub>Nov 27</sub>
+2. 🔨 Pushed 0 commits to **Medical-Guideline-RAG-System** · <sub>Nov 28</sub>
+3. 🔀 Opened a pull request in **portfolio** · <sub>Nov 29</sub>
+4. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 27</sub>
+5. 🔨 Pushed 0 commits to **abdulbaasitkowdu-wq/Team_Acension_SLIIT** · <sub>Nov 27</sub>
+6. 🌱 Created branch codex/manage-client-reviews in **portfolio** · <sub>Nov 27</sub>
 <!-- ACTIVITY:END -->
 
 <img src="assets/divider.svg" width="100%"/>
