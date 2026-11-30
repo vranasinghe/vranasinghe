@@ -158,12 +158,12 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🌱 Created branch feature/UI in **abdulbaasitkowdu-wq/Team_Acension_SLIIT** · <sub>Nov 27</sub>
-2. 🔨 Pushed 0 commits to **Medical-Guideline-RAG-System** · <sub>Nov 28</sub>
-3. 🔀 Opened a pull request in **portfolio** · <sub>Nov 29</sub>
-4. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 27</sub>
-5. 🔨 Pushed 0 commits to **abdulbaasitkowdu-wq/Team_Acension_SLIIT** · <sub>Nov 27</sub>
-6. 🌱 Created branch codex/manage-client-reviews in **portfolio** · <sub>Nov 27</sub>
+1. 🔨 Pushed 0 commits to **portfolio** · <sub>Nov 27</sub>
+2. 🌱 Created branch codex/hero-links-and-project-links in **portfolio** · <sub>Nov 27</sub>
+3. 🌱 Created branch codex/supabase-reviews in **portfolio** · <sub>Nov 27</sub>
+4. 🌱 Created branch feature/UI in **abdulbaasitkowdu-wq/Team_Acension_SLIIT** · <sub>Nov 27</sub>
+5. 🔨 Pushed 0 commits to **Medical-Guideline-RAG-System** · <sub>Nov 28</sub>
+6. 🔀 Opened a pull request in **portfolio** · <sub>Nov 29</sub>
 <!-- ACTIVITY:END -->
 
 <img src="assets/divider.svg" width="100%"/>
