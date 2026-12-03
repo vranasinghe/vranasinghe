@@ -200,10 +200,10 @@ languages: English, Sinhala
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
 1. 🔀 Opened a pull request in **portfolio** · <sub>Dec 3</sub>
-2. 🔨 Pushed 0 commits to **SDMC-Final-Project** · <sub>Dec 2</sub>
-3. 🔀 Opened a pull request in **SDMC-Final-Project** · <sub>Dec 3</sub>
-4. 🌱 Created branch codex/rename-testing-category in **portfolio** · <sub>Dec 2</sub>
-5. 🔀 Opened a pull request in **portfolio** · <sub>Dec 2</sub>
+2. 🔀 Opened a pull request in **portfolio** · <sub>Dec 3</sub>
+3. 🔨 Pushed 0 commits to **SDMC-Final-Project** · <sub>Dec 2</sub>
+4. 🔀 Opened a pull request in **SDMC-Final-Project** · <sub>Dec 3</sub>
+5. 🌱 Created branch codex/rename-testing-category in **portfolio** · <sub>Dec 2</sub>
 6. 🔀 Opened a pull request in **portfolio** · <sub>Dec 2</sub>
 <!-- ACTIVITY:END -->
 
