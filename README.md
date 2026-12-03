@@ -212,7 +212,7 @@ languages: English, Sinhala
 ## 📊 &nbsp;GitHub Analytics
 
 <div align="center">
-<img src="assets/stats-card.svg" height="180" alt="GitHub statistics"/> <img src="assets/top-langs.svg" height="180" alt="Top languages"/><br/>
+<img src="assets/stats-card.svg" width="48%" alt="GitHub statistics"/> <img src="assets/top-langs.svg" width="48%" alt="Top languages"/><br/>
 <img src="assets/streak-card.svg" height="180" alt="Contribution streak"/>
 </div>
 
