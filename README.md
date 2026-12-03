@@ -211,10 +211,6 @@ languages: English, Sinhala
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
-<a href="https://www.facebook.com/your-profile/">
-  <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-&nbsp;
 <a href="https://venuja.online">
   <img src="https://img.shields.io/badge/Portfolio-00aaff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
