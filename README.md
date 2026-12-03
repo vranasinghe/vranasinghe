@@ -149,6 +149,23 @@ languages: English, Sinhala
   </tr>
 </table>
 
+## 🔦 &nbsp;Project Spotlight
+
+<!-- PROJECT-SPOTLIGHT:START -->
+<!-- Updated automatically; do not edit by hand. -->
+<table>
+  <tr><td>
+    <h3><a href="https://github.com/vranasinghe/web-voting-system">web-voting-system</a></h3>
+    <p>A Spring Boot-based web voting system for academic award nominations, featuring role-based access, real-time monitoring, and email notifications. Developed by a 6-member team for a 2nd-year project.</p>
+    <p><img src="https://img.shields.io/badge/JavaScript-8b949e?style=flat-square" alt="JavaScript"/> &nbsp; <a href="https://github.com/vranasinghe/web-voting-system/stargazers">⭐ 1 star</a> &nbsp; <a href="https://github.com/vranasinghe/web-voting-system/forks">🍴 1 fork</a></p>
+    <p><a href="https://github.com/vranasinghe/web-voting-system">Explore repository →</a> · Last pushed: <strong>Jul 26, 2026</strong></p>
+  </td></tr>
+</table>
+<sub>Most-starred active public project; ties use the latest push. Refreshes automatically every six hours.</sub>
+<!-- PROJECT-SPOTLIGHT:END -->
+
+<!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
+
 <!-- RECENT REPOS SECTION -->
 ## 🕒 &nbsp;Recent Repositories
 

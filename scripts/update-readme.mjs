@@ -1,9 +1,11 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {DATA_FILE,USER} from './lib/github.mjs';
 import {fmtDate} from './lib/analyze.mjs';
+import {renderProjectSpotlight} from './lib/spotlight.mjs';
 const data=JSON.parse(await readFile(DATA_FILE)); let readme=await readFile('README.md','utf8'), original=readme;
 const safe=s=>String(s??'').replace(/[|\n\r]/g,' ').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 function block(marker,content) {const re=new RegExp(`(<!-- ${marker}:START -->)[\\s\\S]*?(<!-- ${marker}:END -->)`); if(!re.test(readme)) console.warn(`::warning::Missing ${marker} markers`);else readme=readme.replace(re,(_,a,b)=>`${a}\n<!-- Updated automatically; do not edit by hand. -->\n${content}\n${b}`);}
+block('PROJECT-SPOTLIGHT',renderProjectSpotlight(data.repos,USER));
 const repos=data.repos.filter(r=>!r.isFork&&!r.isArchived&&r.name.toLowerCase()!==USER).sort((a,b)=>(b.pushedAt||'').localeCompare(a.pushedAt||'')).slice(0,5);
 const lines=repos.map(r=>{const l=r.primaryLanguage;const badge=l?`![${safe(l.name)}](https://img.shields.io/badge/${encodeURIComponent(l.name.replaceAll('-','--'))}-${(l.color||'#8b949e').replace('#','')}?style=flat-square)`:'![Unknown](https://img.shields.io/badge/Unknown-8b949e?style=flat-square)';const d=r.description?safe(r.description).slice(0,100):'_No description yet_';const date=r.pushedAt?new Date(r.pushedAt).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'—';return `| [**${safe(r.name)}**](${r.url})${r.stars?` ⭐ ${r.stars}`:''} | ${badge} | ${d} | ${date} |`;});
 block('RECENT-REPOS',`| Repository | Language | Description | Last push |\n| :--- | :--- | :--- | :--- |\n${lines.join('\n')}`);
