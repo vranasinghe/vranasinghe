@@ -9,7 +9,7 @@
   <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-24-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
 <!-- PORTFOLIO & LINKEDIN --><a href="https://venuja.online">
   <img src="https://img.shields.io/badge/Portfolio-venuja.online-00aaff?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-&nbsp;<a href="https://www.linkedin.com/in/your-profile/">
+&nbsp;<a href="https://www.linkedin.com/in/venuja-ranasinghe-522a63423/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-00aaff?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></div>
 
 <!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
@@ -203,7 +203,7 @@ languages: English, Sinhala
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/your-profile/">
+<a href="https://www.linkedin.com/in/venuja-ranasinghe-522a63423/">
   <img src="https://img.shields.io/badge/LinkedIn-00aaff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 &nbsp;
