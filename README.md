@@ -199,12 +199,12 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🔀 Opened a pull request in **portfolio** · <sub>Dec 3</sub>
-2. 🔀 Opened a pull request in **portfolio** · <sub>Dec 3</sub>
-3. 🔨 Pushed 0 commits to **SDMC-Final-Project** · <sub>Dec 2</sub>
-4. 🔀 Opened a pull request in **SDMC-Final-Project** · <sub>Dec 3</sub>
-5. 🌱 Created branch codex/rename-testing-category in **portfolio** · <sub>Dec 2</sub>
-6. 🔀 Opened a pull request in **portfolio** · <sub>Dec 2</sub>
+1. 🌱 Created branch codex/expand-tech-stack in **portfolio** · <sub>Dec 2</sub>
+2. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 2</sub>
+3. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 3</sub>
+4. 🔀 Opened a pull request in **portfolio** · <sub>Dec 3</sub>
+5. 🔀 Opened a pull request in **portfolio** · <sub>Dec 3</sub>
+6. 🔨 Pushed 0 commits to **SDMC-Final-Project** · <sub>Dec 2</sub>
 <!-- ACTIVITY:END -->
 
 <img src="assets/divider.svg" width="100%"/>
