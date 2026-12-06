@@ -6,7 +6,7 @@
 &nbsp;<a href="https://github.com/vranasinghe?tab=followers">
   <!-- FOLLOWERS-BADGE:START --><img src="https://img.shields.io/badge/FOLLOWERS-4-00aaff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Followers"/><!-- FOLLOWERS-BADGE:END --></a>
 &nbsp;<a href="https://github.com/vranasinghe?tab=repositories">
-  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-23-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
+  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-24-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
 <!-- PORTFOLIO & LINKEDIN --><a href="https://venuja.online">
   <img src="https://img.shields.io/badge/Portfolio-venuja.online-00aaff?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 &nbsp;<a href="https://www.linkedin.com/in/venuja-ranasinghe-522a63423/">
@@ -186,11 +186,11 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
+| [**SDMC-Next.Js-app**](https://github.com/vranasinghe/SDMC-Next.Js-app) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 6, 2026 |
+| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 6, 2026 |
 | [**Medical-Guideline-RAG-System**](https://github.com/vranasinghe/Medical-Guideline-RAG-System) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 5, 2026 |
-| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 3, 2026 |
 | [**SDMC-Final-Project**](https://github.com/vranasinghe/SDMC-Final-Project) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 3, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 2, 2026 |
-| [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 30, 2026 |
 <!-- RECENT-REPOS:END -->
 
 <!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
@@ -199,12 +199,12 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🌱 Created branch fix/mobile-tech-stack in **portfolio** · <sub>Dec 3</sub>
-2. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 3</sub>
-3. 🌱 Created branch feature/sdmc-essential-admin in **SDMC-Final-Project** · <sub>Dec 3</sub>
-4. 🌱 Created branch codex/expand-tech-stack in **portfolio** · <sub>Dec 2</sub>
-5. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 2</sub>
-6. 🔀 Opened a pull request in **portfolio** · <sub>Dec 3</sub>
+1. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 6</sub>
+2. 🔀 Opened a pull request in **SDMC-Next.Js-app** · <sub>Dec 6</sub>
+3. 🔀 Opened a pull request in **portfolio** · <sub>Dec 6</sub>
+4. 🔀 Opened a pull request in **SDMC-Next.Js-app** · <sub>Dec 6</sub>
+5. 🔀 Opened a pull request in **portfolio** · <sub>Dec 6</sub>
+6. 🔀 Opened a pull request in **portfolio** · <sub>Dec 6</sub>
 <!-- ACTIVITY:END -->
 
 <img src="assets/divider.svg" width="100%"/>
