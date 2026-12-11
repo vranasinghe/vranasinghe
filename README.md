@@ -6,7 +6,7 @@
 &nbsp;<a href="https://github.com/vranasinghe?tab=followers">
   <!-- FOLLOWERS-BADGE:START --><img src="https://img.shields.io/badge/FOLLOWERS-4-00aaff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Followers"/><!-- FOLLOWERS-BADGE:END --></a>
 &nbsp;<a href="https://github.com/vranasinghe?tab=repositories">
-  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-23-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
+  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-24-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
 <!-- PORTFOLIO & LINKEDIN --><a href="https://venuja.online">
   <img src="https://img.shields.io/badge/Portfolio-venuja.online-00aaff?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 &nbsp;<a href="https://www.linkedin.com/in/venuja-ranasinghe-522a63423/">
@@ -186,11 +186,11 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
+| [**Interactive-UI-design-02**](https://github.com/vranasinghe/Interactive-UI-design-02) | ![HTML](https://img.shields.io/badge/HTML-e34c26?style=flat-square) | Scroll-driven landing page for Kumo, a fictional matcha-strawberry latte brand, with a spinning 3D c | Dec 10, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 9, 2026 |
 | [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 8, 2026 |
 | [**SDMC-Next.Js-app**](https://github.com/vranasinghe/SDMC-Next.Js-app) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 7, 2026 |
 | [**Medical-Guideline-RAG-System**](https://github.com/vranasinghe/Medical-Guideline-RAG-System) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 5, 2026 |
-| [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 30, 2026 |
 <!-- RECENT-REPOS:END -->
 
 <!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
@@ -199,11 +199,11 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 8</sub>
-2. 🌱 Created branch codex/admin-letter-service in **portfolio** · <sub>Dec 8</sub>
-3. 🔀 Opened a pull request in **portfolio** · <sub>Dec 8</sub>
-4. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 7</sub>
-5. 🌱 Created branch codex/fix-stale-resume-download in **portfolio** · <sub>Dec 7</sub>
+1. 🔨 Pushed 0 commits to **Interactive-UI-design-02** · <sub>Dec 10</sub>
+2. 📦 Published a release in **Interactive-UI-design-02** · <sub>Dec 10</sub>
+3. 🌍 Made public **Interactive-UI-design-02** · <sub>Dec 10</sub>
+4. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 8</sub>
+5. 🌱 Created branch codex/admin-letter-service in **portfolio** · <sub>Dec 8</sub>
 6. 🔀 Opened a pull request in **portfolio** · <sub>Dec 8</sub>
 <!-- ACTIVITY:END -->
 
