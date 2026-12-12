@@ -186,7 +186,7 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
-| [**Interactive-UI-design-02**](https://github.com/vranasinghe/Interactive-UI-design-02) | ![HTML](https://img.shields.io/badge/HTML-e34c26?style=flat-square) | Scroll-driven landing page for Kumo, a fictional matcha-strawberry latte brand, with a spinning 3D c | Dec 10, 2026 |
+| [**tide-and-trail**](https://github.com/vranasinghe/tide-and-trail) | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square) | Tide & Trail · Travel Collective: small group trips. Go further. Feel closer. | Dec 12, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 9, 2026 |
 | [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 8, 2026 |
 | [**SDMC-Next.Js-app**](https://github.com/vranasinghe/SDMC-Next.Js-app) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 7, 2026 |
@@ -199,11 +199,11 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🔨 Pushed 0 commits to **Interactive-UI-design-02** · <sub>Dec 10</sub>
-2. 📦 Published a release in **Interactive-UI-design-02** · <sub>Dec 10</sub>
-3. 🌍 Made public **Interactive-UI-design-02** · <sub>Dec 10</sub>
-4. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 8</sub>
-5. 🌱 Created branch codex/admin-letter-service in **portfolio** · <sub>Dec 8</sub>
+1. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 8</sub>
+2. 🌱 Created branch codex/admin-letter-service in **portfolio** · <sub>Dec 8</sub>
+3. 🔀 Opened a pull request in **portfolio** · <sub>Dec 8</sub>
+4. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 7</sub>
+5. 🌱 Created branch codex/fix-stale-resume-download in **portfolio** · <sub>Dec 7</sub>
 6. 🔀 Opened a pull request in **portfolio** · <sub>Dec 8</sub>
 <!-- ACTIVITY:END -->
 
