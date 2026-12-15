@@ -186,11 +186,11 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
+| [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 14, 2026 |
 | [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 13, 2026 |
 | [**Medical-Guideline-RAG-System**](https://github.com/vranasinghe/Medical-Guideline-RAG-System) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 12, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 9, 2026 |
 | [**SDMC-Next.Js-app**](https://github.com/vranasinghe/SDMC-Next.Js-app) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 7, 2026 |
-| [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 30, 2026 |
 <!-- RECENT-REPOS:END -->
 
 <!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
@@ -199,12 +199,12 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🔀 Opened a pull request in **portfolio** · <sub>Dec 13</sub>
-2. 🔀 Opened a pull request in **portfolio** · <sub>Dec 13</sub>
-3. 🔀 Opened a pull request in **portfolio** · <sub>Dec 13</sub>
-4. 🔀 Opened a pull request in **portfolio** · <sub>Dec 13</sub>
-5. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 8</sub>
-6. 🌱 Created branch codex/admin-letter-service in **portfolio** · <sub>Dec 8</sub>
+1. 🌱 Created branch feat/m5-ingestion in **RetailOps** · <sub>Dec 14</sub>
+2. 🌱 Created branch codex/add-fruvella-design-project in **portfolio** · <sub>Dec 13</sub>
+3. 🔨 Pushed 0 commits to **RetailOps** · <sub>Dec 14</sub>
+4. 🌱 Created branch feat/performance-monitoring in **RetailOps** · <sub>Dec 14</sub>
+5. 🔀 Opened a pull request in **RetailOps** · <sub>Dec 14</sub>
+6. 🔀 Opened a pull request in **RetailOps** · <sub>Dec 14</sub>
 <!-- ACTIVITY:END -->
 
 <img src="assets/divider.svg" width="100%"/>
