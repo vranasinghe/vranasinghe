@@ -6,7 +6,7 @@
 &nbsp;<a href="https://github.com/vranasinghe?tab=followers">
   <!-- FOLLOWERS-BADGE:START --><img src="https://img.shields.io/badge/FOLLOWERS-4-00aaff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Followers"/><!-- FOLLOWERS-BADGE:END --></a>
 &nbsp;<a href="https://github.com/vranasinghe?tab=repositories">
-  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-23-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
+  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-22-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
 <!-- PORTFOLIO & LINKEDIN --><a href="https://venuja.online">
   <img src="https://img.shields.io/badge/Portfolio-venuja.online-00aaff?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 &nbsp;<a href="https://www.linkedin.com/in/venuja-ranasinghe-522a63423/">
@@ -190,7 +190,7 @@ languages: English, Sinhala
 | [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 14, 2026 |
 | [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 13, 2026 |
 | [**Medical-Guideline-RAG-System**](https://github.com/vranasinghe/Medical-Guideline-RAG-System) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 12, 2026 |
-| [**SDMC-Next.Js-app**](https://github.com/vranasinghe/SDMC-Next.Js-app) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 7, 2026 |
+| [**Multi-Agent-System**](https://github.com/vranasinghe/Multi-Agent-System) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 29, 2026 |
 <!-- RECENT-REPOS:END -->
 
 <!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
