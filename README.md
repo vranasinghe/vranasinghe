@@ -186,8 +186,8 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
-| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 19, 2026 |
-| [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 18, 2026 |
+| [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 20, 2026 |
+| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 20, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 16, 2026 |
 | [**Medical-Guideline-RAG-System**](https://github.com/vranasinghe/Medical-Guideline-RAG-System) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 12, 2026 |
 | [**Multi-Agent-System**](https://github.com/vranasinghe/Multi-Agent-System) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Nov 29, 2026 |
@@ -199,11 +199,11 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🔨 Pushed 0 commits to **RetailOps** · <sub>Dec 18</sub>
-2. 🌱 Created branch codex/release-remediation in **RetailOps** · <sub>Dec 18</sub>
-3. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 18</sub>
-4. 🌱 Created branch docs/professional-readme in **portfolio** · <sub>Dec 18</sub>
-5. 🔀 Opened a pull request in **portfolio** · <sub>Dec 19</sub>
+1. 🔀 Opened a pull request in **portfolio** · <sub>Dec 20</sub>
+2. 🔨 Pushed 0 commits to **RetailOps** · <sub>Dec 18</sub>
+3. 🌱 Created branch codex/release-remediation in **RetailOps** · <sub>Dec 18</sub>
+4. 🔨 Pushed 0 commits to **portfolio** · <sub>Dec 18</sub>
+5. 🌱 Created branch docs/professional-readme in **portfolio** · <sub>Dec 18</sub>
 6. 🔀 Opened a pull request in **portfolio** · <sub>Dec 19</sub>
 <!-- ACTIVITY:END -->
 
