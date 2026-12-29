@@ -6,7 +6,7 @@
 &nbsp;<a href="https://github.com/vranasinghe?tab=followers">
   <!-- FOLLOWERS-BADGE:START --><img src="https://img.shields.io/badge/FOLLOWERS-4-00aaff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Followers"/><!-- FOLLOWERS-BADGE:END --></a>
 &nbsp;<a href="https://github.com/vranasinghe?tab=repositories">
-  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-23-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
+  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-24-00aaff?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Repos"/><!-- REPOS-BADGE:END --></a><br/>
 <!-- PORTFOLIO & LINKEDIN --><a href="https://venuja.online">
   <img src="https://img.shields.io/badge/Portfolio-venuja.online-00aaff?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 &nbsp;<a href="https://www.linkedin.com/in/venuja-ranasinghe-522a63423/">
@@ -186,11 +186,11 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
+| [**Road_Lense_AI**](https://github.com/vranasinghe/Road_Lense_AI) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 29, 2026 |
+| [**Real-Time-Chat-App**](https://github.com/vranasinghe/Real-Time-Chat-App) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 29, 2026 |
 | [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 28, 2026 |
-| [**Real-Time-Chat-App**](https://github.com/vranasinghe/Real-Time-Chat-App) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 28, 2026 |
 | [**EduRisk-Analytics**](https://github.com/vranasinghe/EduRisk-Analytics) | ![R](https://img.shields.io/badge/R-198CE7?style=flat-square) | Exam-risk statistics in R: from tests and models to an alert rule with assumed costs. Synthetic data | Dec 25, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 23, 2026 |
-| [**RetailOps**](https://github.com/vranasinghe/RetailOps) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 20, 2026 |
 <!-- RECENT-REPOS:END -->
 
 <!-- DIVIDER --><img src="assets/divider.svg" width="100%"/>
@@ -199,11 +199,11 @@ languages: English, Sinhala
 
 <!-- ACTIVITY:START -->
 <!-- Updated automatically; do not edit by hand. -->
-1. 🌱 Created branch feat/add-edurisk-walkthrough-video in **portfolio** · <sub>Dec 27</sub>
-2. 🔀 Opened a pull request in **portfolio** · <sub>Dec 28</sub>
-3. 🌱 Created branch feature/encryption-and-staff-dashboard in **Real-Time-Chat-App** · <sub>Dec 27</sub>
-4. 🔀 Opened a pull request in **Real-Time-Chat-App** · <sub>Dec 28</sub>
-5. 🔀 Opened a pull request in **Real-Time-Chat-App** · <sub>Dec 28</sub>
+1. 🌱 Created branch feature/cybersentinel-project in **portfolio** · <sub>Dec 28</sub>
+2. 🔨 Pushed 0 commits to **Real-Time-Chat-App** · <sub>Dec 28</sub>
+3. 🌱 Created branch feat/add-edurisk-walkthrough-video in **portfolio** · <sub>Dec 27</sub>
+4. 🔀 Opened a pull request in **portfolio** · <sub>Dec 28</sub>
+5. 🌱 Created branch feature/encryption-and-staff-dashboard in **Real-Time-Chat-App** · <sub>Dec 27</sub>
 6. 🔀 Opened a pull request in **Real-Time-Chat-App** · <sub>Dec 28</sub>
 <!-- ACTIVITY:END -->
 
