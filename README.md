@@ -186,9 +186,9 @@ languages: English, Sinhala
 <!-- Updated automatically; do not edit by hand. -->
 | Repository | Language | Description | Last push |
 | :--- | :--- | :--- | :--- |
+| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Jan 1, 2027 |
 | [**Road_Lense_AI**](https://github.com/vranasinghe/Road_Lense_AI) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 29, 2026 |
 | [**Real-Time-Chat-App**](https://github.com/vranasinghe/Real-Time-Chat-App) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 29, 2026 |
-| [**portfolio**](https://github.com/vranasinghe/portfolio) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square) | _No description yet_ | Dec 28, 2026 |
 | [**EduRisk-Analytics**](https://github.com/vranasinghe/EduRisk-Analytics) | ![R](https://img.shields.io/badge/R-198CE7?style=flat-square) | Exam-risk statistics in R: from tests and models to an alert rule with assumed costs. Synthetic data | Dec 25, 2026 |
 | [**Multi-Tenant-AI-Customer-Support-Platform-with-RAG**](https://github.com/vranasinghe/Multi-Tenant-AI-Customer-Support-Platform-with-RAG) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | _No description yet_ | Dec 23, 2026 |
 <!-- RECENT-REPOS:END -->
